@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-myquizeapp-dev-c0819-authRole",
+      "UnauthRoleArn": "arn:aws:iam::942260436806:role/amplify-myquizeapp-dev-c0819-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::942260436806:role/amplify-myquizeapp-dev-c0819-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-myquizeapp-dev-c0819-deployment",
+      "UnauthRoleName": "amplify-myquizeapp-dev-c0819-unauthRole",
+      "StackName": "amplify-myquizeapp-dev-c0819",
+      "StackId": "arn:aws:cloudformation:us-east-1:942260436806:stack/amplify-myquizeapp-dev-c0819/eda31120-d0cf-11f0-a2aa-0affd9811f89",
+      "AmplifyAppId": "dte07zx521iy1"
+    },
+    "categories": {
+      "auth": {
+        "myquizeapp0c494bf3": {}
+      }
+    }
+  }
+}
